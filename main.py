@@ -17,7 +17,7 @@ from reports import reports
 # =====================================
 
 st.set_page_config(
-    page_title="Smart Campus Management System",
+    page_title="Smart Campus Information System",
     page_icon="🎓",
     layout="wide"
 )
@@ -126,7 +126,7 @@ if st.session_state.show_splash:
     st.markdown(
         """
         <div class='sub-title'>
-        Building A Smart Campus Tomorrow
+        Building A Smart Campus Tomorrow (by CG-031 and CG-032)
         </div>
         """,
         unsafe_allow_html=True
