@@ -117,7 +117,7 @@ if st.session_state.show_splash:
     st.markdown(
         """
         <div class='main-title'>
-        Smart Campus Management System
+        Smart Campus Information System
         </div>
         """,
         unsafe_allow_html=True
@@ -213,7 +213,7 @@ else:
     with top1:
 
         st.title(
-            "🎓 Smart Campus Management System"
+            "🎓 Smart Campus Information System"
         )
 
     with top2:
@@ -490,7 +490,7 @@ else:
     st.sidebar.write("---")
 
     st.sidebar.info(
-        "Smart Campus Management System"
+        "Smart Campus Information System"
     )
 
     # =====================================
@@ -502,7 +502,7 @@ else:
     ):
 
         st.success(
-            "Thank you for using Smart Campus Management System."
+            "Thank you for using Smart Campus Information System."
         )
 
         st.session_state.logged_in = False
